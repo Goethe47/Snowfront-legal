@@ -1,0 +1,2 @@
+# Snowfront legal
+Public English-language privacy and licence notices for Snowfront by Goethe47. GitHub Pages: main branch / root. The owner will enable Pages and confirm its URL. This release-preparation policy describes the no-live-ads state; update after testing actual SDK behaviour and before enabling live ads. No credentials, tracking scripts, app signing material, or game source is included.
